@@ -1,127 +1,133 @@
-# 👋 HELLO, I'M MASKANA RAMADHANI!
 
-### 🎓 Informatics Student | Backend Developer Enthusiast | Tech Explorer
+# 👋 HALO, SAYA MASKANA RAMADHANI!
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Learning+%26+Building+Every+Day;Turning+Ideas+Into+Code;Future+Software+Developer](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Learning+%26+Building+Every+Day;Turning+Ideas+Into+Code;Future+Software+Developer)" />
-\</p>
+### 🎓 Mahasiswa Informatika | Backend Development Enthusiast
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Backend%20Development-0A66C2?style=for-the-badge](https://img.shields.io/badge/Focus-Backend%20Development-0A66C2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Always%20Learning-2EA44F?style=for-the-badge](https://img.shields.io/badge/Status-Always%20Learning-2EA44F?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/University-UNIRA-orange?style=for-the-badge](https://img.shields.io/badge/University-UNIRA-orange?style=for-the-badge)" />
-\</p>
+Selamat datang di GitHub saya! Saya adalah mahasiswa Informatika di **Universitas Madura (UNIRA)** yang memiliki ketertarikan pada pemrograman, teknologi, dan pengembangan perangkat lunak.
+
+![Profile Views](https://komarev.com/ghpvc/?username=020-dhani&color=blue&style=flat-square&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/020-dhani?style=flat-square&color=blue)
+![GitHub stars](https://img.shields.io/github/stars/020-dhani?style=flat-square&color=yellow)
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 👨‍💻 TENTANG SAYA
 
-Hello! I'm **Maskana Ramadhani**, an Informatics student at **Universitas Madura (UNIRA)**, Indonesia.
+- 🎓 **Nama:** Maskana Ramadhani
+- 🏫 **Universitas:** Universitas Madura (UNIRA)
+- 🆔 **NIM:** 2024520020
+- 📚 **Program Studi:** Informatika
+- 📍 **Lokasi:** Pamekasan, Indonesia
+- 💻 **Minat:** Backend Development
+- 🌱 **Sedang belajar:** Flutter, Dart, REST API, dan Database
 
-I'm passionate about technology, programming, and software development. I enjoy exploring how applications work, solving problems through code, and building projects that turn ideas into something useful.
-
-Currently, I'm focusing on strengthening my programming fundamentals and exploring backend development, API integration, and mobile application development.
-
-- 🎓 Informatics Student — Universitas Madura
-- 💻 Interested in Backend & Software Development
-- 🌱 Currently learning Flutter, Dart, REST API, and Database
-- 🔍 Enjoy exploring new technologies and solving problems
-- 🚀 Building projects while improving my skills
-- 📍 Pamekasan, Indonesia
+Saya senang mempelajari teknologi baru, membangun aplikasi, serta memahami bagaimana sebuah sistem bekerja. Saya percaya bahwa kemampuan pemrograman berkembang melalui latihan, konsistensi, dan pengalaman membuat proyek.
 
 ---
 
-## 🛠️ TECH STACK & TOOLS
+## 🛠️ TEKNOLOGI DAN TOOLS
 
-### 💻 Programming & Development
+### Programming & Development
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=dart,flutter,html,css,js,nodejs](https://skillicons.dev/icons?i=dart,flutter,html,css,js,nodejs)" />
-\</p>
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### ⚙️ Tools & Platforms
+### Tools & Platforms
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,git,github,postman,mysql,windows](https://skillicons.dev/icons?i=vscode,git,github,postman,mysql,windows)" />
-\</p>
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 🚀 PROYEK UNGGULAN
 
 ### 01. Student CRUD API
 
 **Flutter | Dart | REST API**
 
-A student data management application integrated with a REST API.
+Aplikasi pengelolaan data mahasiswa yang terintegrasi dengan REST API.
 
-- Create student data
-- Display student data
-- Update existing data
-- Delete student data
-- API integration using HTTP requests
+Fitur utama:
+- Create: Menambahkan data.
+- Read: Menampilkan data.
+- Update: Mengubah data.
+- Delete: Menghapus data.
 
-🔗 **Repository:** [Student CRUD API](https://github.com/020-dhani/student-crud-api)
+🔗 [Lihat Repository Student CRUD API](https://github.com/020-dhani/student-crud-api)
 
 ### 02. EventHub
 
 **Web Development | Svelte**
 
-A web development project created as part of an academic project.
+Proyek aplikasi web untuk memenuhi tugas akademik Pemrograman Web.
 
-- Web application development
-- User interface implementation
-- Project-based programming experience
+🔗 [Lihat Repository EventHub](https://github.com/020-dhani/EventHub)
 
 ---
 
-## 📊 GITHUB STATISTICS
+## 📊 STATISTIK GITHUB
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=020-dhani&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=020-dhani\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=020-dhani&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=020-dhani\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=020-dhani&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img width="95%" src="[https://streak-stats.demolab.com?user=020-dhani&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=020-dhani\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=020-dhani&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=020-dhani&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🧠 CURRENT LEARNING JOURNEY
+## 🧠 PERJALANAN BELAJAR
 
-| Area                | Focus                                       |
-| ------------------- | ------------------------------------------- |
-| Backend Development | Understanding server-side programming       |
-| REST API            | HTTP methods and API integration            |
-| Flutter & Dart      | Building mobile applications                |
-| Database            | Data management and SQL fundamentals        |
-| Git & GitHub        | Version control and collaboration           |
-| Web Development     | Building and understanding web applications |
-
----
-
-## 🎯 MY GOALS
-
-- [ ] Become more confident in backend development
-- [ ] Build applications integrated with REST APIs
-- [ ] Improve Flutter and Dart programming skills
-- [ ] Understand database design and management
-- [ ] Create more useful personal projects
-- [ ] Contribute to collaborative software projects
+| Bidang | Fokus Pembelajaran |
+|---|---|
+| Backend Development | Dasar pemrograman sisi server |
+| REST API | HTTP Methods dan integrasi API |
+| Flutter & Dart | Pengembangan aplikasi mobile |
+| Database | SQL dan pengelolaan data |
+| Web Development | HTML, CSS, JavaScript |
+| Git & GitHub | Version Control |
 
 ---
 
-## 💡 MY PRINCIPLE
+## 🎯 TARGET DAN TUJUAN
 
-\<p align="center">   \<i>"Great developers are not born with great skills. They build them through curiosity, consistency, and continuous learning."\</i> \</p>
+- [ ] Memperdalam kemampuan Backend Development.
+- [ ] Menguasai integrasi REST API.
+- [ ] Meningkatkan kemampuan Flutter dan Dart.
+- [ ] Memahami perancangan database.
+- [ ] Membangun aplikasi yang bermanfaat.
+- [ ] Mengembangkan portofolio pemrograman.
+- [ ] Berkolaborasi dalam proyek pengembangan perangkat lunak.
 
 ---
 
-## 🤝 LET'S CONNECT
+## 💡 MOTIVASI
 
-\<p align="center">   \<a href="[https://github.com/020-dhani](https://github.com/020-dhani)">     \<img src="[https://img.shields.io/badge/GitHub-020--dhani-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-020--dhani-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+> "Great things are built one line of code at a time."
+>
+> Terus belajar, terus mencoba, dan jangan berhenti berkembang.
 
-\<p align="center">   \<b>Thanks for visiting my profile!\</b>\<br/>   ⭐ Keep Learning • Keep Building • Keep Growing \</p>
+---
 
-\<p align="center">   \<sub>Made with ❤️ by Maskana Ramadhani | Informatics Student — UNIRA\</sub> \</p>
+## 🤝 MARI TERHUBUNG
+
+🐙 **GitHub:** [@020-dhani](https://github.com/020-dhani)
+
+---
+
+<p align="center">
+
+⭐ TERIMA KASIH TELAH MENGUNJUNGI PROFIL SAYA!
+
+**KEEP LEARNING • KEEP BUILDING • KEEP GROWING**
+
+</p>
+
+<p align="center">
+Dibuat dengan ❤️ oleh **Maskana Ramadhani**
+</p>
